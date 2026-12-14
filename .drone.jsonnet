@@ -9,11 +9,11 @@ local php = '8.3.36-fpm-bookworm';
 local mariadb = '10.5.16-alpine';
 local debian = 'bookworm-slim';
 local python = '3.12-slim-bookworm';
-local platform = '26.08.01';
+local platform = '26.12.01';
 local playwright = 'mcr.microsoft.com/playwright:v1.48.2-jammy';
 local store_publisher = 'stable-346';
-local distro_default = 'bookworm';
-local distros = ['bookworm'];
+local distro_default = 'trixie';
+local distros = ['trixie', 'bookworm'];
 
 local platform_image(distro) =
   'syncloud/platform-' + distro + ':' + platform;
